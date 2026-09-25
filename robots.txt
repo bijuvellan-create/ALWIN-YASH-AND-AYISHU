@@ -1,0 +1,11 @@
+# robots.txt — ALWIN YASH AND EYSHU | Ladies Only Dresses
+# Replace https://YOUR_DOMAIN_PLACEHOLDER.com/ with your live domain.
+
+User-agent: *
+Allow: /
+
+# No private areas exist yet, but keep them blocked as the site grows.
+Disallow: /checkout
+Disallow: /admin
+
+Sitemap: https://YOUR_DOMAIN_PLACEHOLDER.com/sitemap.xml
