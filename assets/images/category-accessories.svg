@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800" role="img">
+<defs>
+<linearGradient id="bg" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="800"><stop offset="0" stop-color="#141a16"/><stop offset="1" stop-color="#0b0e0c"/></linearGradient>
+<radialGradient id="glow" gradientUnits="userSpaceOnUse" cx="400" cy="380" r="420">
+<stop offset="0" stop-color="#e8c25a" stop-opacity=".26"/><stop offset="1" stop-color="#e8c25a" stop-opacity="0"/></radialGradient>
+<linearGradient id="sheen" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="1000">
+<stop offset="0" stop-color="#ffffff" stop-opacity=".14"/><stop offset=".5" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity=".22"/></linearGradient>
+<filter id="drop" x="-30%" y="-20%" width="160%" height="150%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#000" flood-opacity=".5"/></filter>
+<filter id="soft" x="-30%" y="-20%" width="160%" height="150%"><feGaussianBlur stdDeviation="10"/></filter>
+<linearGradient id="f0" gradientUnits="userSpaceOnUse" x1="180" y1="220" x2="640" y2="820">
+  <stop offset="0" stop-color="#df9d8f"/><stop offset=".55" stop-color="#d98a7a"/><stop offset="1" stop-color="#8f5b51"/></linearGradient>
+<pattern id="p0" width="70" height="70" patternUnits="userSpaceOnUse" patternTransform="rotate(-24)">
+<path d="M10 20q22 -14 44 0q-22 14 -44 0Z" fill="#e6b3a9" opacity=".3"/><path d="M28 52q18 -12 36 0q-18 12 -36 0Z" fill="#e6b3a9" opacity=".24"/></pattern>
+<mask id="m0" maskUnits="userSpaceOnUse" x="0" y="0" width="800" height="1000">
+<g fill="#fff"><path d="M232 250C300 214 500 214 568 250C596 266 596 300 566 314C520 336 452 322 400 306C348 322 280 336 234 314C204 300 204 266 232 250Z"/></g></mask>
+</defs>
+<rect width="800" height="800" fill="url(#bg)"/>
+<rect width="800" height="800" fill="url(#glow)"/>
+<ellipse cx="400" cy="744" rx="240" ry="22.400000000000002" fill="#000" opacity=".45" filter="url(#soft)"/>
+<g filter="url(#drop)"><g transform="translate(0,60) scale(0.78)">
+<g mask="url(#m0)">
+  <rect x="0" y="0" width="800" height="1000" fill="url(#f0)"/>
+  <rect x="0" y="0" width="800" height="1000" fill="url(#p0)"/>
+  <rect x="0" y="0" width="800" height="1000" fill="url(#sheen)"/>
+  
+  
+  
+</g>
+<g fill="none" stroke="#000" stroke-opacity=".32" stroke-width="3"><path d="M232 250C300 214 500 214 568 250C596 266 596 300 566 314C520 336 452 322 400 306C348 322 280 336 234 314C204 300 204 266 232 250Z"/></g>
+</g></g>
+
+
+</svg>

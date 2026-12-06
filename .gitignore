@@ -39,3 +39,5 @@ yarn-error.log*
 # --- OS / misc ---
 Thumbs.db
 desktop.ini
+
+.vercel
